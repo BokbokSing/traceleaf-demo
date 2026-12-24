@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#141411;font:15px/1.45 Arial,Helvetica,sans-serif}
+header,nav,.brand,footer,section{display:flex;align-items:center;gap:1.35rem;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{padding:12px clamp(16px,4vw,70px);border-bottom:1px solid #ddd}
+.brand{font:bold 26px Georgia,serif;gap:6px;letter-spacing:-1px}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{background:#edff14}
+main{width:min(96vw,1160px, max(750px,125vh));padding:0 12px;margin:0 auto}
+h1{font:normal clamp(1.8rem,3.2vw,2.9rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:.65em 0}
+video{display:block;width:100%;aspect-ratio:16/9;outline:1px solid #ddd;background:#fff;object-fit:contain}
+section{gap:.4rem;margin:16px 0 22px}
+button{font:inherit;font-size:14px;cursor:pointer;color:inherit;background:white;border:1px solid #ddd;padding:7px 11px;border-radius:6px}
+button span{font-variant-numeric:tabular-nums;margin-right:.5em;color:#50504a}
+button[aria-current],button:hover{background:#edff14;border-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid #111;outline-offset:2px}
+footer{border-top:1px solid #ddd;padding:14px 0 24px;font-size:14px}
+@media(max-width:650px){header,footer{gap:12px}nav{gap:14px;font-size:14px}section{display:grid;grid-template-columns:repeat(2,1fr)}button{text-align:left;padding:8px;font-size:13px}}
