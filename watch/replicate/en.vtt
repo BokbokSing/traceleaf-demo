@@ -2,18 +2,18 @@ WEBVTT
 
 1
 00:00:00.400 --> 00:00:04.300
-Can AI agents reproduce a scientific
-discovery?
+Can AI agents reproduce
+a scientific discovery?
 
 2
 00:00:05.200 --> 00:00:11.440
-In 2019, Wu, Wang and Evans reported a
-striking pattern in Nature.
+In 2019, Wu, Wang and Evans reported
+a striking pattern in Nature.
 
 3
-00:00:12.000 --> 00:00:17.350
-To see what they measured, imagine a paper
-that builds on two earlier studies.
+00:00:11.690 --> 00:00:17.760
+To see what they measured, imagine a
+paper that builds on two earlier studies.
 
 4
 00:00:18.220 --> 00:00:22.450
@@ -32,8 +32,8 @@ fell, while citations generally rose.
 
 7
 00:00:31.620 --> 00:00:34.730
-Could I recover both curves from the
-authors’ data?
+Could I recover both curves
+from the authors’ data?
 
 8
 00:00:35.350 --> 00:00:39.750
@@ -47,8 +47,8 @@ The study designer proposed a plan.
 
 10
 00:00:45.040 --> 00:00:50.570
-The analyst wrote two queries. The reviewer chose
-which claims the evidence could support.
+The analyst wrote two queries. The reviewer
+chose which claims the evidence could support.
 
 11
 00:00:51.280 --> 00:00:56.450
@@ -57,31 +57,30 @@ for over 24 million cited papers.
 
 12
 00:00:56.950 --> 00:01:01.000
-For the comparison, I kept papers
-with one to ten authors.
+For the comparison, I kept
+papers with one to ten authors.
 
 13
-00:01:01.460 --> 00:01:05.590
-I ranked each group’s mean against the
-full distribution of scores.
+00:01:01.220 --> 00:01:05.840
+I ranked each group’s mean against
+the full distribution of scores.
 
 14
 00:01:06.270 --> 00:01:10.500
-Look at the citation curve. There’s a
-small dip right here.
+Look at the citation curve.
+There’s a small dip right here.
 
 15
 00:01:11.000 --> 00:01:16.050
-Papers with two authors averaged
-23.89 citations.
+Papers with two authors
+averaged 23.89 citations.
 
 16
 00:01:16.630 --> 00:01:21.160
-For three authors, the average fell
-to 22.56.
+For three authors, the average fell to 22.56.
 
 17
-00:01:21.750 --> 00:01:24.430
+00:01:21.940 --> 00:01:24.890
 Where did those two points come from?
 
 18
@@ -91,13 +90,13 @@ It groups papers by team size.
 
 19
 00:01:30.360 --> 00:01:34.550
-This line takes the average citation
-count within each group.
+This line takes the average
+citation count within each group.
 
 20
 00:01:35.040 --> 00:01:39.100
-The second query splits the papers
-into six citation bands.
+The second query splits the
+papers into six citation bands.
 
 21
 00:01:39.600 --> 00:01:44.440
@@ -106,8 +105,7 @@ results against a separate calculation.
 
 22
 00:01:46.120 --> 00:01:48.750
-I wrote the reference calculation in
-Python.
+I wrote the reference calculation in Python.
 
 23
 00:01:50.120 --> 00:01:55.550
@@ -120,120 +118,110 @@ They share the same input, so both
 could miss a problem in the data.
 
 25
-00:02:01.300 --> 00:02:06.050
-I also checked the ranks by counting papers
-below each value and ties at that value.
+00:02:01.620 --> 00:02:04.030
+How close were my results to the original?
 
 26
-00:02:07.810 --> 00:02:11.800
-The report script builds these
-figures from the checked tables.
+00:02:04.300 --> 00:02:09.060
+I compared 120 published
+values across four panels.
 
 27
-00:02:16.300 --> 00:02:21.060
-I compared 120 published values
-across four panels.
-
-28
-00:02:21.490 --> 00:02:25.140
+00:02:09.390 --> 00:02:13.220
 The circles show the published values.
 The lines show my estimates.
 
+28
+00:02:13.650 --> 00:02:17.780
+For disruption, the average gap
+was a third of a percentile point.
+
 29
-00:02:25.650 --> 00:02:29.780
-For disruption, the average gap was a
-third of a percentile point.
+00:02:18.060 --> 00:02:21.940
+For citations, the gap was
+0.038 citations per paper.
 
 30
-00:02:30.040 --> 00:02:33.710
-For citations, it was less than four
-hundredths of a citation per paper.
-
-31
-00:02:34.270 --> 00:02:38.430
+00:02:22.270 --> 00:02:26.430
 But splitting the papers into citation
 bands reveals a larger difference.
 
-32
-00:02:38.850 --> 00:02:44.410
+31
+00:02:26.850 --> 00:02:32.410
 Look at five authors, among papers
 cited between two and nine times.
 
+32
+00:02:32.900 --> 00:02:37.380
+The published rank was about sixty-seven.
+Mine was about seventy-four.
+
 33
-00:02:44.900 --> 00:02:49.380
-The published rank was about sixty-
-seven. Mine was about seventy-four.
+00:02:37.960 --> 00:02:41.190
+That’s a gap of nearly
+seven percentile points.
 
 34
-00:02:49.960 --> 00:02:53.190
-That’s a gap of nearly seven
-percentile points.
-
-35
-00:02:54.430 --> 00:02:59.520
+00:02:42.400 --> 00:02:47.900
 The original notebook ranked the means
 against a random sample of 10,000 papers.
 
-36
-00:03:00.040 --> 00:03:02.900
+35
+00:02:48.120 --> 00:02:50.520
 I used the full distribution.
 
+36
+00:02:51.250 --> 00:02:56.180
+That might explain part of the
+gap. I can’t say how much.
+
 37
-00:03:03.360 --> 00:03:08.300
-That might explain part of the gap. I
-can’t say how much.
+00:02:56.930 --> 00:03:02.350
+I had one more question. Does the pattern
+hold for papers published in the same year?
 
 38
-00:03:08.930 --> 00:03:14.350
-I had one more question. Does the pattern hold
-for papers published in the same year?
+00:03:04.000 --> 00:03:07.020
+The original dataset has no publication years.
 
 39
-00:03:16.000 --> 00:03:19.020
-The original dataset has no
-publication years.
-
-40
-00:03:19.940 --> 00:03:25.330
+00:03:07.940 --> 00:03:13.330
 So I used a different sample from
 SciSciNet, covering sixty-one years.
 
-41
-00:03:25.780 --> 00:03:31.520
+40
+00:03:13.780 --> 00:03:19.520
 Within each year, I compared papers by a
 single author with papers by teams of ten.
 
+41
+00:03:20.260 --> 00:03:25.840
+In fifty-six of those years, solo
+papers had higher average disruption.
+
 42
-00:03:32.260 --> 00:03:37.840
-In fifty-six of those years, solo papers
-had higher average disruption.
+00:03:26.420 --> 00:03:31.080
+In fifty-three, they received
+fewer citations on average.
 
 43
-00:03:38.420 --> 00:03:43.080
-In fifty-three, they received fewer
-citations on average.
+00:03:31.750 --> 00:03:38.480
+That’s a similar pattern in a different population.
+It doesn’t tell us what joining a larger team would do.
 
 44
-00:03:43.750 --> 00:03:50.480
-That’s a similar pattern in a different population. It
-doesn’t tell us what joining a larger team would do.
-
-45
-00:03:51.320 --> 00:03:56.950
+00:03:39.320 --> 00:03:44.950
 This study covers cited articles. I used the
 authors’ scores and reproduced selected findings.
 
+45
+00:03:45.580 --> 00:03:48.610
+Across these papers, two patterns stand out.
+
 46
-00:03:57.580 --> 00:04:00.610
-Across these papers, two patterns
-stand out.
+00:03:49.240 --> 00:03:52.700
+Larger teams tend to receive more citations.
 
 47
-00:04:01.240 --> 00:04:04.700
-Larger teams tend to receive more
-citations.
-
-48
-00:04:05.050 --> 00:04:08.550
-Smaller teams tend to produce more
-disruptive work.
+00:03:53.050 --> 00:03:56.740
+Smaller teams had higher average disruption.
